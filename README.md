@@ -55,8 +55,8 @@ ORVEXIA started on a collection route: the first products solve problems I saw f
 
 <table>
 <tr>
-<td width="50%"><img src="assets/screens/autopromo.webp" alt="ORVEXIA Autopromo AI — desktop and mobile" /><br/><b>ORVEXIA Autopromo AI</b> · plan, approve and publish social media posts from one place</td>
-<td width="50%"><img src="assets/screens/grooming-hub.webp" alt="ORVEXIA Grooming Hub — desktop and mobile" /><br/><b>ORVEXIA Grooming Hub</b> · bookings, clients and pets for grooming salons</td>
+<td width="50%"><img src="assets/screens/autopromo.webp" alt="ORVEXIA Autopromo — desktop and mobile" /><br/><b><a href="https://orvexiatech.com/autopromo">ORVEXIA Autopromo</a></b> · plan, approve and publish social media posts from one place</td>
+<td width="50%"><img src="assets/screens/grooming-hub.webp" alt="ORVEXIA Grooming Hub — desktop and mobile" /><br/><b><a href="https://orvexiatech.com/groominghub">ORVEXIA Grooming Hub</a></b> · bookings, clients and pets for grooming salons</td>
 </tr>
 </table>
 
@@ -112,7 +112,7 @@ Status labels are honest: **Beta** = private testing · **In dev** = being built
 | <img src="https://orvexiatech.com/logos/browser-icon.webp" width="32" alt="" /> | [Browser](https://orvexiatech.com/browser) | In dev | Desktop browser with privacy and AI built in. |
 | <img src="https://orvexiatech.com/logos/shield-icon.webp" width="32" alt="" /> | [Shield](https://orvexiatech.com/shield) | In dev | Cybersecurity platform, being built. |
 | <img src="https://orvexiatech.com/logos/calendar-icon.webp" width="32" alt="" /> | [Calendar](https://orvexiatech.com/calendar) | In dev | Calendar, tasks, reminders and deadlines in one place. |
-| <img src="https://orvexiatech.com/logos/autopromo-icon.webp" width="32" alt="" /> | [Autopromo AI](https://orvexiatech.com/autopromo) | **Coming soon** | Plan, approve and publish social media posts from one place. |
+| <img src="https://orvexiatech.com/logos/autopromo-icon.webp" width="32" alt="" /> | [Autopromo](https://orvexiatech.com/autopromo) | **Coming soon** | Plan, approve and publish social media posts from one place. |
 | <img src="https://orvexiatech.com/logos/trading-icon.webp" width="32" alt="" /> | [Elite Trading AI](https://orvexiatech.com/trading) | In dev | Market research and analysis. Not investment advice. |
 
 ### Communication, marketplaces, learning & more
