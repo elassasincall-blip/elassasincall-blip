@@ -32,20 +32,37 @@ ORVEXIA started on a collection route: the first products solve problems I saw f
 <td width="50%"><a href="https://orvexiatech.com"><img src="assets/screens/orvexiatech.webp" alt="ORVEXIA Technologies corporate site — desktop and mobile" /></a><br/><b>ORVEXIA Technologies</b> · <a href="https://orvexiatech.com">orvexiatech.com</a></td>
 <td width="50%"><a href="https://orvexia.dev"><img src="assets/screens/portafolio.webp" alt="Ernys Nápoles portfolio — desktop and mobile" /></a><br/><b>Portfolio</b> · <a href="https://orvexia.dev">orvexia.dev</a></td>
 </tr>
+<tr>
+<td width="50%"><a href="https://orvexia-meet.pages.dev"><img src="assets/screens/meet.webp" alt="ORVEXIA Meet — desktop and mobile" /></a><br/><b>ORVEXIA Meet</b> · <a href="https://orvexia-meet.pages.dev">orvexia-meet.pages.dev</a></td>
+<td width="50%"><a href="https://reviews.orvexiatech.com"><img src="assets/screens/reviews.webp" alt="ORVEXIA Reviews — desktop and mobile" /></a><br/><b>ORVEXIA Reviews</b> · <a href="https://reviews.orvexiatech.com">reviews.orvexiatech.com</a></td>
+</tr>
 </table>
 
-<sub>Real screenshots of the live sites, October 2026.</sub>
+<sub>Real screenshots of the live sites, October–November 2026.</sub>
 
 | | Product | What it is |
 |---|---|---|
 | <img src="https://orvexiatech.com/logos/aba-icon.webp" width="36" alt="" /> | **[ORVEXIA ABA Professionals](https://bcbazone.com)** | Study platform for the RBT, BCaBA and BCBA certification exams. One-time purchases, never a subscription. |
 | <img src="https://orvexiatech.com/logos/store-icon.webp" width="36" alt="" /> | **[ORVEXIA Store](https://orvexia.store)** | E-commerce marketplace with thousands of products across many categories. |
 | <img src="https://orvexiatech.com/logos/portfolios-icon.webp" width="36" alt="" /> | **[ORVEXIA Portafolios](https://orvexia.dev)** | My portfolio: projects, journey, blog and certifications. |
+| <img src="https://orvexiatech.com/logos/meet-icon.webp" width="36" alt="" /> | **[ORVEXIA Meet](https://orvexia-meet.pages.dev)** | Video meetings, calls and classes, in the browser and as a Windows app. |
+| <img src="https://orvexiatech.com/favicon.png" width="36" alt="" /> | **[ORVEXIA Reviews](https://reviews.orvexiatech.com)** | Independent public reviews for every ORVEXIA product. |
 | <img src="https://orvexiatech.com/logos/explica-icon.webp" width="36" alt="" /> | **[ORVEXIA Explica](https://orvexiatech.com/explica)** | Short videos that explain technology clearly, presented by the ORVEXIA Boy. |
 | <img src="https://orvexiatech.com/logos/boy-icon.webp" width="36" alt="" /> | **[ORVEXIA Boy](https://orvexiatech.com/boy)** | The brand character who explains technology across ORVEXIA. |
 | <img src="https://orvexiatech.com/logos/abagirl-icon.webp" width="36" alt="" /> | **[ABA Professionals Girl](https://orvexiatech.com/abagirl)** | The educational presenter of ORVEXIA ABA Professionals. |
 
-## Coming soon — ORVEXIA GO
+## Coming soon
+
+<table>
+<tr>
+<td width="50%"><img src="assets/screens/autopromo.webp" alt="ORVEXIA Autopromo AI — desktop and mobile" /><br/><b>ORVEXIA Autopromo AI</b> · plan, approve and publish social media posts from one place</td>
+<td width="50%"><img src="assets/screens/grooming-hub.webp" alt="ORVEXIA Grooming Hub — desktop and mobile" /><br/><b>ORVEXIA Grooming Hub</b> · bookings, clients and pets for grooming salons</td>
+</tr>
+</table>
+
+<sub>Development builds shown with sample data.</sub>
+
+### ORVEXIA GO
 
 Delivery for the United States, opening city by city. Restaurants and drivers can already sign up at **[orvexiago.com](https://orvexiago.com)**; each city opens once it has enough restaurants and drivers.
 
@@ -53,6 +70,15 @@ Delivery for the United States, opening city by city. Restaurants and drivers ca
 <tr>
 <td width="50%"><a href="https://orvexiago.com/?registro=comercio"><img src="assets/screens/go-card-restaurants.webp" alt="ORVEXIA GO card for restaurants: commission from 10%, no monthly or sign-up fees, QR to sign up" /></a><br/><b>For restaurants</b> · scan or <a href="https://orvexiago.com/?registro=comercio">sign up here</a></td>
 <td width="50%"><a href="https://orvexiago.com/?registro=chofer"><img src="assets/screens/go-card-drivers.webp" alt="ORVEXIA GO card for drivers (Spanish): $1.99 monthly subscription, 80% of the delivery fee, 100% of tips, QR to apply" /></a><br/><b>For drivers</b> · scan or <a href="https://orvexiago.com/?registro=chofer">apply here</a></td>
+</tr>
+</table>
+
+## Client work
+
+<table>
+<tr>
+<td width="50%"><a href="https://usapetgroomingpro.us.com"><img src="assets/screens/aurora-luxe.webp" alt="USA Pet Grooming Pro website — desktop and mobile" /></a><br/><b>USA Pet Grooming Pro</b> (Aurora Luxe Pet Grooming LLC, Katy, TX) · <a href="https://usapetgroomingpro.us.com">usapetgroomingpro.us.com</a><br/><sub>Website with online booking, customer accounts and pet profiles, built and run by ORVEXIA.</sub></td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -86,7 +112,7 @@ Status labels are honest: **Beta** = private testing · **In dev** = being built
 | <img src="https://orvexiatech.com/logos/browser-icon.webp" width="32" alt="" /> | [Browser](https://orvexiatech.com/browser) | In dev | Desktop browser with privacy and AI built in. |
 | <img src="https://orvexiatech.com/logos/shield-icon.webp" width="32" alt="" /> | [Shield](https://orvexiatech.com/shield) | In dev | Cybersecurity platform, being built. |
 | <img src="https://orvexiatech.com/logos/calendar-icon.webp" width="32" alt="" /> | [Calendar](https://orvexiatech.com/calendar) | In dev | Calendar, tasks, reminders and deadlines in one place. |
-| <img src="https://orvexiatech.com/logos/autopromo-icon.webp" width="32" alt="" /> | [Autopromo AI](https://orvexiatech.com/autopromo) | In dev | Plan, approve and publish social media posts from one place. |
+| <img src="https://orvexiatech.com/logos/autopromo-icon.webp" width="32" alt="" /> | [Autopromo AI](https://orvexiatech.com/autopromo) | **Coming soon** | Plan, approve and publish social media posts from one place. |
 | <img src="https://orvexiatech.com/logos/trading-icon.webp" width="32" alt="" /> | [Elite Trading AI](https://orvexiatech.com/trading) | In dev | Market research and analysis. Not investment advice. |
 
 ### Communication, marketplaces, learning & more
@@ -94,8 +120,7 @@ Status labels are honest: **Beta** = private testing · **In dev** = being built
 | | Product | Status | What it does |
 |---|---|---|---|
 | <img src="https://orvexiatech.com/logos/chat-icon.webp" width="32" alt="" /> | [ZBLACK](https://orvexiatech.com/chat) | In dev | Messaging: chats, calls, voice notes and files. |
-| <img src="https://orvexiatech.com/logos/meet-icon.webp" width="32" alt="" /> | [Meet](https://orvexiatech.com/meet) | In dev | Video meetings, calls and classes. |
-| <img src="https://orvexiatech.com/logos/go-icon.webp" width="32" alt="" /> | [GO](https://orvexiago.com) | **Coming soon** | Delivery app for the United States that opens zone by zone. [See the cards ↑](#coming-soon--orvexia-go) |
+| <img src="https://orvexiatech.com/logos/go-icon.webp" width="32" alt="" /> | [GO](https://orvexiago.com) | **Coming soon** | Delivery app for the United States that opens zone by zone. [See the cards ↑](#orvexia-go) |
 | <img src="https://orvexiatech.com/logos/homeservices-icon.webp" width="32" alt="" /> | [Home Services](https://orvexiatech.com/homeservices) | In dev | Find, book and run home-service jobs. |
 | <img src="https://orvexiatech.com/logos/property-icon.webp" width="32" alt="" /> | [Property Suite](https://orvexiatech.com/property) | In dev | Property management for managers, maintenance and residents. |
 | <img src="https://orvexiatech.com/logos/ingo-icon.webp" width="32" alt="" /> | [Ingo IA](https://orvexiatech.com/ingo) | In dev | Voice-first English learning, even with the screen off. |
