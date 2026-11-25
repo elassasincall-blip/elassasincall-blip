@@ -78,11 +78,18 @@ Delivery for the United States, opening city by city. Restaurants and drivers ca
 <table>
 <tr>
 <td width="50%"><a href="https://usapetgroomingpro.us.com"><img src="assets/screens/aurora-luxe.webp" alt="USA Pet Grooming Pro website — desktop and mobile" /></a><br/><b>USA Pet Grooming Pro</b> (Aurora Luxe Pet Grooming LLC, Katy, TX) · <a href="https://usapetgroomingpro.us.com">usapetgroomingpro.us.com</a><br/><sub>Website with online booking, customer accounts and pet profiles, built and run by ORVEXIA.</sub></td>
-<td width="50%"><img src="assets/screens/roda-movil.webp" alt="RODA MÓVIL mobile tire service app — desktop and mobile, demo" /><br/><b>RODA MÓVIL</b> · <b>Coming soon</b> · <a href="https://orvexiatech.com/services#work">see it on orvexiatech.com</a><br/><sub>App for a mobile tire service with vans in the Houston area: buy tires with installation at home or work, mount your own tires or book a flat repair, with booking by WhatsApp and SMS. Demo with sample data.</sub></td>
-</tr>
-<tr>
 <td width="50%"><img src="assets/screens/insurance-agency.webp" alt="Insurance agency website — desktop and mobile, demo mode" /><br/><b>Insurance agency website</b> · <b>Coming soon</b> · <a href="https://orvexiatech.com/services#work">see it on orvexiatech.com</a><br/><sub>Nationwide site for an independent U.S. insurance agency: auto, home, life and health, and commercial trucking, quotes reviewed by a licensed agent, five languages. Shown in demo mode.</sub></td>
-<td width="50%"></td>
+</tr>
+</table>
+
+## Demos
+
+What ORVEXIA can build for a business, shown with demo brands and sample data.
+
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/elassasincall-blip/verante-real-estate-3d-demo"><img src="assets/screens/verante.webp" alt="VERANTE 3D real-estate website — concept demo" /></a><br/><b>VERANTE</b> · <b>Concept demo</b> · <a href="https://github.com/elassasincall-blip/verante-real-estate-3d-demo">screenshots and details</a><br/><sub>Cinematic sales website for a fictional luxury waterfront tower: hover the tower to pick a level, the floor plan floats in space and you step into each room full screen, plus an interactive 3D mode. AI-generated concept images.</sub></td>
+<td width="50%"><a href="https://github.com/elassasincall-blip/roda-movil-tire-service-pwa-demo"><img src="assets/screens/roda-movil.webp" alt="RODA MÓVIL mobile tire service app — desktop and mobile, demo" /></a><br/><b>RODA MÓVIL</b> · <b>Demo</b> · <a href="https://github.com/elassasincall-blip/roda-movil-tire-service-pwa-demo">screenshots and details</a><br/><sub>App for a mobile tire service with vans in the Houston area: buy tires with installation at home or work, mount your own tires or book a flat repair, with booking by WhatsApp and SMS. Demo with sample data.</sub></td>
 </tr>
 </table>
 
