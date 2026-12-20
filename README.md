@@ -23,6 +23,15 @@ I'm a self-taught developer. I design, code, test and ship web, mobile and AI pr
 
 ![ORVEXIA websites](assets/orvexiatech.png)
 
+### New this month
+<img src="assets/orvexia-notes-icon.png" width="28" align="left" alt="">
+
+**[ORVEXIA Notes 1.0](https://orvexia.dev/notes/)**: quick-notes app for Windows I built with Electron: floating sticky notes, global hotkeys, folders and #tags, reminders, a PIN vault with AES-256-GCM encryption, backups and optional AI.
+
+![ORVEXIA Notes](assets/orvexia-notes.png)
+
+Two new demos with fictional brands and sample data: **[CargoLink RD](https://orvexia.dev/demos/cargolink-rd/)** (freight and moving app with memberships and map tracking) and **[Studio Aurora](https://orvexia.dev/demos/studio-aurora/)** (website for an architecture and interior design studio, 7 languages).
+
 ### Public code
 - [**orvexia-playwright-tests**](https://github.com/elassasincall-blip/orvexia-playwright-tests): automated tests with Playwright and TypeScript
 - [**orvexia-showcase**](https://github.com/elassasincall-blip/orvexia-showcase): screenshots and small pieces of real code from ORVEXIA products
